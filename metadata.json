@@ -1,0 +1,8 @@
+{
+  "name": "Copy of PureGold - The Heart of Kareli Jaggery",
+  "description": "Premium organic jaggery powder from India's jaggery hub, Kareli (MP). 100% chemical-free, nutrient-rich, and hand-crafted.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
